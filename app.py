@@ -15,7 +15,7 @@ st.caption("Night Delivery Performance | Business Intelligence Dashboard")
 # Load data
 @st.cache_data
 def load_data():
-    orders = pd.read_csv("dashboard_orders.csv")
+    orders = pd.read_csv("https://huggingface.co/datasets/dharanika2301/zippto-night-owl-data/resolve/main/dashboard_orders.csv")
     fixed = pd.read_csv("fixed_cost_by_city_date.csv")
 
     orders["created_at_ist"] = pd.to_datetime(
